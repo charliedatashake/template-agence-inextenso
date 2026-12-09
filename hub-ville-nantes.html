@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposition gabarit page hub ville (Nantes) - In Extenso</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#00002C; --orange:#F58220; --cyan:#00AADB; --grey:#EFF4F6; --black:#000;
+    --font-title:"Trade Gothic LT Std BoldCn","Oswald","Arial Narrow",sans-serif;
+    --font-body:"Trade Gothic LT Std","Arimo",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:var(--font-body);font-size:18px;line-height:1.6;color:#000;background:#fff;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+  h1,h2,h3{font-family:var(--font-title);text-transform:uppercase;font-weight:500;color:var(--ink);margin:0 0 18px;}
+  h1{font-size:56px;line-height:1.02;color:#fff;}
+  h2{font-size:42px;line-height:1.05;}
+  h3{font-size:22px;line-height:1.1;}
+  p{margin:0 0 16px;}
+  a{color:#000;text-decoration:none;}
+  section{padding:68px 0;}
+  section.grey{background:var(--grey);}
+  .eyebrow{font-family:var(--font-title);text-transform:uppercase;color:var(--orange);font-size:18px;letter-spacing:.04em;margin-bottom:10px;display:block;font-weight:600;}
+  .lead{font-size:20px;max-width:780px;}
+  .btn{display:inline-block;background:#000;color:#fff;font-family:var(--font-body);font-size:16px;font-weight:700;padding:14px 26px;border:0;border-radius:0;cursor:pointer;transition:background .2s;}
+  .btn:hover{background:var(--orange);}
+  .btn.orange{background:var(--orange);}
+  .btn.orange:hover{background:#000;}
+  .btn.ghost{background:transparent;border:2px solid #fff;color:#fff;}
+  .tag{position:absolute;top:14px;right:14px;font-family:var(--font-body);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:5px 11px;border-radius:30px;z-index:2;}
+  .tag.new{background:var(--orange);color:#fff;}
+  .tag.reinforce{background:var(--cyan);color:#fff;}
+  .tag.exist{background:#d3d3d3;color:#222;}
+  .rel{position:relative;}
+  .hero{background:linear-gradient(125deg,#00002C 0%,#001a4d 60%,#003a73 100%);color:#fff;padding:90px 0 80px;position:relative;}
+  .hero .crumb{font-size:14px;color:#aac4e6;margin-bottom:22px;}
+  .hero .crumb a{color:#aac4e6;}
+  .hero .bar{width:74px;height:6px;background:var(--orange);margin:0 0 24px;}
+  .hero p{color:#e7eefb;font-size:20px;max-width:640px;}
+  .grid{display:grid;gap:26px;}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+  .card{background:#fff;border:1px solid #e3e9ee;padding:26px;}
+  section.grey .card{background:#fff;}
+  .card .ico{width:44px;height:44px;background:var(--orange);margin-bottom:14px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-title);font-size:20px;}
+  .card.link:hover{border-color:var(--orange);}
+  .card.link h3:after{content:" \2192";color:var(--orange);}
+  /* NAP / coordonnees */
+  .nap{display:grid;grid-template-columns:1fr 1.1fr;gap:0;border:1px solid #e3e9ee;}
+  .nap .info{padding:34px 36px;}
+  .nap .map{background:#dfe6ec;min-height:320px;display:flex;align-items:center;justify-content:center;color:#7a8794;font-family:var(--font-title);text-transform:uppercase;}
+  .nap dl{margin:0;}
+  .nap dt{font-family:var(--font-title);text-transform:uppercase;color:var(--orange);font-size:14px;margin-top:16px;}
+  .nap dd{margin:2px 0 0;font-size:17px;}
+  .tel{font-family:var(--font-title);font-size:30px;color:var(--ink);}
+  /* etapes */
+  .step{display:flex;gap:20px;padding:20px 0;border-top:1px solid #dfe6ec;}
+  .step:first-child{border-top:0;}
+  .step .num{font-family:var(--font-title);font-size:42px;color:var(--orange);line-height:1;min-width:64px;}
+  /* chiffres */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center;}
+  .stat .v{font-family:var(--font-title);font-size:56px;color:var(--orange);line-height:1;}
+  .stat .l{font-size:15px;color:#445;}
+  /* equipe */
+  .person{text-align:center;}
+  .person .ph{width:100%;aspect-ratio:1/1;background:linear-gradient(135deg,#cfd8e0,#eef3f7);margin-bottom:12px;}
+  .person .role{color:var(--cyan);font-weight:700;font-size:14px;}
+  /* avis carrousel */
+  .reviews{display:flex;gap:20px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory;}
+  .review{min-width:330px;max-width:330px;background:#fff;border:1px solid #e3e9ee;padding:24px;scroll-snap-align:start;}
+  .review .stars{color:var(--orange);font-size:18px;letter-spacing:2px;margin-bottom:10px;}
+  .review .who{font-weight:700;margin-top:12px;font-size:15px;}
+  .gnote{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #e3e9ee;padding:12px 18px;}
+  .gnote .n{font-family:var(--font-title);font-size:34px;color:var(--ink);}
+  .gnote .stars{color:var(--orange);font-size:16px;letter-spacing:2px;}
+  /* faq */
+  .faq details{border-bottom:1px solid #dfe6ec;padding:18px 0;}
+  .faq summary{font-family:var(--font-title);text-transform:uppercase;font-size:20px;color:var(--ink);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary:after{content:"+";color:var(--orange);font-size:26px;line-height:1;}
+  .faq details[open] summary:after{content:"\2013";}
+  .faq p{margin-top:14px;margin-bottom:0;}
+  /* bureaux proximite */
+  .bureau{border:1px solid #e3e9ee;padding:22px;}
+  .bureau h3{font-size:20px;margin-bottom:6px;}
+  .bureau .d{font-size:15px;color:#445;}
+  .bureau a.go{color:var(--orange);font-weight:700;font-size:15px;}
+  /* conversion */
+  .conv{display:grid;grid-template-columns:1fr 1fr;}
+  .conv .left{background:var(--orange);color:#fff;padding:52px 44px;}
+  .conv .left h2{color:#fff;}
+  .conv .left a{color:#fff;font-weight:700;}
+  .conv .right{background:var(--ink);color:#fff;padding:52px 44px;}
+  .conv .field{display:block;width:100%;padding:13px 14px;margin-bottom:14px;border:0;font-family:var(--font-body);font-size:16px;}
+  .legend{background:#00002C;color:#fff;font-size:13px;padding:12px 24px;text-align:center;}
+  .legend .chip{display:inline-block;padding:3px 10px;border-radius:20px;font-weight:700;font-size:11px;text-transform:uppercase;margin:0 4px;}
+  .chip.new{background:var(--orange);}.chip.reinforce{background:var(--cyan);}.chip.exist{background:#d3d3d3;color:#222;}
+  .maill{font-size:14px;color:#5d5d5d;margin-top:12px;}
+  /* V2 : les + de l'agence (hero) */
+  .plus{margin-top:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .plus .lab{font-family:var(--font-title);text-transform:uppercase;color:#fff;font-size:17px;letter-spacing:.03em;display:inline-flex;align-items:center;gap:8px;}
+  .plus .lab b{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;background:#7fd3c0;color:var(--ink);font-size:22px;line-height:1;}
+  .plus a{font-family:var(--font-title);text-transform:uppercase;font-size:15px;color:#fff;border:1.5px solid #7fd3c0;padding:5px 14px;border-radius:30px;}
+  .plus a:hover{background:#7fd3c0;color:var(--ink);}
+  /* V2 : photo agence + reseaux sociaux */
+  .nap .side{display:grid;grid-template-rows:1fr 1fr;}
+  .nap .photo{background:linear-gradient(135deg,#b9c6d1,#e4ebf1);display:flex;align-items:center;justify-content:center;color:#5c6b78;font-family:var(--font-title);text-transform:uppercase;text-align:center;padding:12px;}
+  .socials{display:flex;gap:10px;margin-top:8px;}
+  .socials a{width:38px;height:38px;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:var(--ink);}
+  .socials a:hover{background:var(--orange);border-color:var(--orange);color:#fff;}
+  /* V2 : expertises au format profil */
+  .xp-row{display:flex;gap:22px;overflow-x:auto;padding-bottom:14px;scroll-snap-type:x mandatory;margin-top:30px;}
+  .xp{min-width:270px;max-width:270px;background:#FFF8DC;scroll-snap-align:start;display:flex;flex-direction:column;}
+  .xp .img{height:130px;background:linear-gradient(135deg,#c9d3db,#eef2f5);}
+  .xp .band{background:#FFCC29;padding:14px 18px 16px;}
+  .xp .band small{display:block;font-family:var(--font-title);text-transform:uppercase;font-size:13px;color:var(--ink);opacity:.75;}
+  .xp .band h3{color:#fff;font-size:21px;margin:2px 0 0;text-shadow:0 1px 0 rgba(0,0,0,.08);}
+  .xp .body{padding:14px 18px 18px;font-size:15px;line-height:1.45;flex:1;}
+  .xp .body a{display:inline-block;margin-top:8px;font-family:var(--font-title);text-transform:none;font-style:italic;text-decoration:underline;font-size:15px;}
+  .xp .body a:after{content:"  \2192";text-decoration:none;}
+  .xp.spe .band{background:var(--ink);}
+  .xp.spe .band small{color:#7fd3c0;opacity:1;}
+  /* V2 : temoignages */
+  .temo{background:#fff;border:1px solid #e3e9ee;padding:26px;display:flex;flex-direction:column;}
+  .temo q{font-size:19px;line-height:1.45;quotes:"\00AB\00A0" "\00A0\00BB";color:var(--ink);}
+  .temo .meta{margin-top:16px;font-size:14px;color:#445;}
+  .temo .meta strong{display:block;color:#000;font-size:16px;}
+  .temo a{margin-top:14px;color:var(--orange);font-weight:700;font-size:15px;}
+  .src{display:inline-flex;gap:8px;align-items:center;}
+  .src .g{font-weight:700;color:#4285F4;}
+  .src .c{font-weight:700;color:#12b312;}
+  .review .via{font-size:12px;color:#5d5d5d;margin-top:2px;}
+  .v3{display:inline-block;background:#FFCC29;color:var(--ink);font-size:11px;font-weight:700;text-transform:uppercase;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle;}
+  .v4{display:inline-block;background:#000;color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle;}
+  .v2{display:inline-block;background:#7fd3c0;color:var(--ink);font-size:11px;font-weight:700;text-transform:uppercase;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle;}
+  @media(max-width:900px){.g2,.g3,.g4,.nap,.conv,.stats{grid-template-columns:1fr;}h1{font-size:38px;}h2{font-size:30px;}}
+</style>
+</head>
+<body>
+<style>
+  .ag{border:1px solid #e3e9ee;background:#fff;padding:24px;display:flex;flex-direction:column;position:relative;}
+  .ag .n{font-family:var(--font-title);font-size:15px;color:var(--orange);text-transform:uppercase;}
+  .ag h3{margin:4px 0 8px;font-size:22px;}
+  .ag .z{font-size:14px;color:#445;margin-bottom:10px;}
+  .ag .a{font-size:15px;line-height:1.45;}
+  .ag .r{margin-top:8px;font-size:14px;}
+  .ag .r b{color:var(--orange);letter-spacing:1px;}
+  .ag .sp{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;}
+  .ag .sp span{font-size:12px;border:1.5px solid #7fd3c0;padding:2px 10px;border-radius:20px;color:var(--ink);font-weight:700;}
+  .ag a.go{margin-top:auto;color:var(--orange);font-weight:700;font-size:15px;}
+  .ag.warn{border:2px dashed var(--orange);}
+  .mapbig{background:#dfe6ec;min-height:340px;display:flex;align-items:center;justify-content:center;color:#5c6b78;font-family:var(--font-title);text-transform:uppercase;text-align:center;padding:20px;margin:24px 0 30px;position:relative;}
+  .mapbig .pin{position:absolute;width:18px;height:18px;background:var(--orange);border-radius:50% 50% 50% 0;transform:rotate(-45deg);}
+  .xpert{border:1px solid #e3e9ee;background:#fff;padding:22px;}
+  .xpert h3{font-size:20px;margin-bottom:10px;}
+  .xpert ul{margin:0;padding:0;list-style:none;font-size:15px;}
+  .xpert li{padding:6px 0;border-top:1px solid #eef2f5;}
+  .xpert li:first-child{border-top:0;}
+  .xpert li span{display:block;font-size:13px;color:var(--cyan);font-weight:700;}
+  table.notes{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px;}
+  table.notes td,table.notes th{padding:10px 12px;border-bottom:1px solid #dfe6ec;text-align:left;}
+  table.notes th{font-family:var(--font-title);text-transform:uppercase;font-weight:500;color:var(--ink);font-size:15px;}
+  .sugg{display:inline-block;background:#fff3e6;color:#8a4a00;border:1px solid #f5c08a;font-size:11px;font-weight:700;padding:1px 8px;border-radius:20px;vertical-align:middle;}
+  .hubchip{display:inline-block;background:var(--ink);color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle;}
+</style>
+
+<div class="legend">
+  Maquette gabarit page hub ville In Extenso, cas pilote Nantes (CSS repris du site) &nbsp;|&nbsp;
+  <span class="chip exist">Existant</span> déjà en place &nbsp;
+  <span class="chip reinforce">A renforcer</span> présent mais faible &nbsp;
+  <span class="chip new">Nouveau bloc</span> à ajouter &nbsp;|&nbsp;
+  <span class="hubchip">Hub</span> bloc propre au hub (absent du gabarit agence) &nbsp;
+  <span class="sugg">à valider</span> donnée à confirmer par les agences
+</div>
+
+<!-- H1. HERO + PREUVE SOCIALE -->
+<header class="hero rel">
+  <span class="tag reinforce">A renforcer</span>
+  <div class="wrap">
+    <div class="crumb"><a href="#">Accueil</a> &rsaquo; <a href="#">Nos agences</a> &rsaquo; Nantes</div>
+    <div class="bar"></div>
+    <span class="eyebrow" style="color:#fff;opacity:.85">Cabinet d'expertise comptable</span>
+    <h1>Votre expert-comptable<br>à Nantes</h1>
+    <p>Cinq agences In Extenso dans la métropole nantaise, de l'Erdre au vignoble, pour votre comptabilité, votre paie, votre fiscalité et vos projets de création ou de développement.</p>
+    <p style="margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+      <span style="color:var(--orange);font-size:22px;letter-spacing:3px;">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      <strong style="font-family:var(--font-title);font-size:24px;color:#fff;">4,8/5</strong>
+      <span style="color:#e7eefb;font-size:17px;">108 avis clients sur nos agences nantaises</span>
+    </p>
+    <div class="plus">
+      <span class="lab"><b>+</b> Nos spécialistes à Nantes</span>
+      <a href="#experts">Création et reprise</a>
+      <a href="#experts">Innovation</a>
+      <a href="#experts">Franchise</a>
+      <a href="#experts">Audit et CAC</a>
+    </div>
+    <p style="margin-top:22px;"><a href="#contact" class="btn orange">Être recontacté</a> &nbsp; <a href="#agences" class="btn ghost">Trouver l'agence la plus proche</a></p>
+    <p class="maill" style="color:#aac4e6;max-width:780px;">H1 conservé, il porte déjà le mot-clé « expert-comptable à Nantes ». Le chapô annonce le nombre réel d'agences (5, la page en annonce 4 aujourd'hui). Note moyenne pondérée des 4 pages agences qui en affichent une (Erdre 4,9 sur 47 avis, Saint-Herblain 4,7 sur 39, Haute-Goulaine 4,6 sur 16, Centre 4,8 sur 6), synchronisée automatiquement, jamais saisie à la main. Les badges renvoient vers le bloc experts de la page (ancres internes, pas de lien sortant doublé).</p>
+  </div>
+</header>
+
+<!-- H2. INTRO LOCALE -->
+<section class="rel">
+  <span class="tag reinforce">A renforcer</span>
+  <div class="wrap">
+    <span class="eyebrow">L'expertise In Extenso à Nantes</span>
+    <h2>Votre cabinet d'expertise comptable à Nantes</h2>
+    <div class="grid g2" style="margin-top:10px;">
+      <p>Vous créez votre entreprise en centre-ville, vous dirigez une PME à Saint-Herblain ou vous développez un commerce dans le vignoble nantais ? Vous cherchez un expert-comptable à Nantes qui connaît le tissu économique local et reste joignable quand une décision se présente. Les cinq agences In Extenso de la métropole tiennent votre comptabilité, établissent vos comptes annuels, gèrent votre paie et vous conseillent en fiscalité, en droit des sociétés et en gestion.</p>
+      <p>Chaque agence s'appuie sur des experts-comptables associés et des spécialistes identifiés, de l'innovation à la franchise, du commissariat aux comptes au secteur associatif. Vous gardez un interlocuteur de proximité, et vous profitez des ressources d'In Extenso Ouest Atlantique et du réseau national pour les sujets pointus, comme la transmission d'entreprise, le développement à l'international ou la gestion de patrimoine.</p>
+    </div>
+    <p class="maill">Remplace le paragraphe actuel (« Acteur majeur [...] propose 4 agences à Nantes »). Sémantique couverte : expert-comptable à Nantes, cabinet d'expertise comptable, comptes annuels, paie, fiscalité, droit des sociétés, métropole, Saint-Herblain, vignoble nantais, Ouest Atlantique. Haut de page volontairement dense, c'est la partie que les moteurs IA lisent en priorité.</p>
+  </div>
+</section>
+
+<!-- H3. NOS 5 AGENCES + CARTE + ZONES DESSERVIES -->
+<section class="grey rel" id="agences">
+  <span class="tag reinforce">A renforcer</span>
+  <div class="wrap">
+    <span class="eyebrow">Nos agences</span>
+    <h2>Nos 5 agences d'expertise comptable à Nantes</h2>
+    <p class="lead">Choisissez l'agence la plus proche de votre entreprise. Toutes proposent le même accompagnement, chacune avec ses spécialistes.</p>
+    <div class="mapbig">
+      Carte interactive des 5 agences (Google Maps ou OpenStreetMap)<br>un repère par agence, clic = fiche agence
+      <span class="pin" style="top:22%;left:62%"></span><span class="pin" style="top:46%;left:30%"></span><span class="pin" style="top:52%;left:50%"></span><span class="pin" style="top:66%;left:46%"></span><span class="pin" style="top:60%;left:78%"></span>
+    </div>
+    <div class="grid g3">
+      <div class="ag">
+        <span class="n">Nantes nord</span>
+        <h3>Nantes Erdre</h3>
+        <div class="z">Nantes nord, Carquefou, La Chapelle-sur-Erdre, Sucé-sur-Erdre <span class="sugg">à valider</span></div>
+        <div class="a">6 rue Édouard Nignon, 44372 Nantes Cedex 3<br>02 40 52 59 00<br>Du lundi au vendredi, 8h30-12h30 et 13h45-17h30</div>
+        <div class="r"><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b> 4,9/5 &middot; 47 avis</div>
+        <div class="sp"><span>Création et reprise</span><span>PME</span><span>Franchise</span><span>Audit et CAC</span></div>
+        <a class="go" href="https://www.inextenso.fr/agence/expert-comptable-nantes-erdre/">Agence In Extenso Nantes Erdre</a>
+      </div>
+      <div class="ag">
+        <span class="n">Nantes ouest</span>
+        <h3>Nantes Saint-Herblain</h3>
+        <div class="z">Saint-Herblain, Orvault, Couëron, Indre, Sautron <span class="sugg">à valider</span></div>
+        <div class="a">1 rue Benjamin Franklin, 44801 Saint-Herblain Cedex<br>02 51 80 18 00<br>Du lundi au jeudi, 8h30-12h30 et 14h-18h</div>
+        <div class="r"><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b> 4,7/5 &middot; 39 avis</div>
+        <div class="sp"><span>Innovation</span><span>Professions libérales</span><span>Associations</span><span>Immobilier</span><span>International</span></div>
+        <a class="go" href="https://www.inextenso.fr/agence/expert-comptable-nantes-saint-herblain/">Agence In Extenso Nantes Saint-Herblain</a>
+      </div>
+      <div class="ag">
+        <span class="n">Centre-ville</span>
+        <h3>Nantes Centre</h3>
+        <div class="z">Centre-ville, île de Nantes <span class="sugg">à valider</span></div>
+        <div class="a">Bâtiment Eureka, 1er étage, [n° et rue à compléter], 44200 Nantes<br>02 51 80 18 00 <span class="sugg">même n° que Saint-Herblain, à vérifier</span><br>Du lundi au jeudi, 8h30-12h30 et 14h-18h</div>
+        <div class="r"><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b> 4,8/5 &middot; 6 avis</div>
+        <div class="sp"><span>Innovation</span><span>Création d'entreprise</span><span>TPE et PME</span></div>
+        <a class="go" href="https://www.inextenso.fr/agence/expert-comptable-nantes-centre/">Agence In Extenso Nantes Centre</a>
+      </div>
+      <div class="ag warn">
+        <span class="n">Nantes sud</span>
+        <h3>Nantes Sud (Rezé)</h3>
+        <div class="z">Rezé, Bouguenais, Saint-Sébastien-sur-Loire, Les Sorinières <span class="sugg">à valider</span></div>
+        <div class="a">4 rue Robert Schuman, 44400 Rezé<br>02 28 91 26 99<br>[horaires à compléter]</div>
+        <div class="r">[note à afficher dès que la fiche Google est reliée]</div>
+        <a class="go" href="#">[page agence à créer]</a>
+      </div>
+      <div class="ag">
+        <span class="n">Sud-est et vignoble</span>
+        <h3>Haute-Goulaine</h3>
+        <div class="z">Haute-Goulaine, Basse-Goulaine, Vertou, Saint-Julien-de-Concelles, vignoble nantais <span class="sugg">à valider</span></div>
+        <div class="a">78 rue Georges Charpak, parc d'activités de la Lande Saint-Martin, 44115 Haute-Goulaine<br>02 40 13 65 65<br>Du lundi au jeudi, 8h30-12h30 et 13h30-17h30</div>
+        <div class="r"><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b> 4,6/5 &middot; 16 avis</div>
+        <div class="sp"><span>Artisanat</span><span>Création et reprise</span></div>
+        <a class="go" href="https://www.inextenso.fr/agence/expert-comptable-haute-goulaine/">Agence In Extenso Haute-Goulaine</a>
+      </div>
+    </div>
+    <p class="maill">Bloc existant enrichi. Par carte, en plus du NAP actuel : la zone desservie (communes, à valider par les agences, elle répond aux recherches « cabinet comptable Carquefou », « Saint-Herblain », « Saint-Sébastien-sur-Loire » qui touchent déjà la page), les horaires, la note, les spécialités (tirées des fiches des interlocuteurs) et un lien texte dont l'ancre porte le nom de l'agence. NAP identique au caractère près à la fiche Google de chaque agence. Points à régler : Nantes Sud n'a pas de page agence, l'adresse de Nantes Centre n'a pas de numéro de rue, Centre et Saint-Herblain affichent le même téléphone.</p>
+  </div>
+</section>
+
+<!-- H4. POURQUOI IN EXTENSO A NANTES -->
+<section class="rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Vos bénéfices</span>
+    <h2>Pourquoi choisir In Extenso à Nantes ?</h2>
+    <div class="grid g4" style="margin-top:24px;">
+      <div class="card"><div class="ico">1</div><h3>Un cabinet près de chez vous</h3><p>Nord, ouest, sud, centre ou vignoble, vous rencontrez votre expert-comptable sans traverser la métropole.</p></div>
+      <div class="card"><div class="ico">2</div><h3>Tous les métiers du chiffre réunis</h3><p>Comptabilité, social, juridique, fiscal, audit et conseil au même endroit. Vous gagnez du temps et vos dossiers restent cohérents.</p></div>
+      <div class="card"><div class="ico">3</div><h3>Des spécialistes identifiés</h3><p>Création, innovation, franchise, associations, immobilier, commissariat aux comptes. Vous savez à qui parler.</p></div>
+      <div class="card"><div class="ico">4</div><h3>Vos chiffres en temps réel</h3><p>Avec <a href="https://www.inextenso.fr/inexweb/" style="text-decoration:underline">Inexweb, votre espace client en ligne</a>, vous suivez votre activité et échangez vos pièces avec votre cabinet.</p></div>
+    </div>
+    <p class="maill">Logique V4 (bénéfices avant solutions), au format pictos validé avec Justine. Réassurance locale, sans ressortir l'argument « 250 agences ».</p>
+  </div>
+</section>
+
+<!-- H5. EXPERTISES + MAILLAGE MONTANT -->
+<section class="grey rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Nos solutions</span>
+    <h2>Les expertises de nos agences nantaises</h2>
+    <div class="xp-row">
+      <div class="xp"><div class="img"></div><div class="band"><small>Créez</small><h3>Création et reprise</h3></div><div class="body">Vous choisissez votre statut, construisez votre prévisionnel et préparez vos rendez-vous bancaires.<br><a href="https://www.inextenso.fr/nos-offres/creation-reprise-entreprise/">Création et reprise d'entreprise</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Pilotez</small><h3>Comptabilité</h3></div><div class="body">Vous déléguez la tenue et la révision de vos comptes et recevez des comptes annuels fiables.<br><a href="https://www.inextenso.fr/nos-offres/comptabilite/">Comptabilité</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Pilotez</small><h3>Social et paie</h3></div><div class="body">Vos bulletins, vos déclarations sociales et vos questions de droit du travail sont traités.<br><a href="https://www.inextenso.fr/nos-offres/gestion-sociale-et-paie/">Gestion sociale et paie</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Pilotez</small><h3>Fiscalité</h3></div><div class="body">Vous sécurisez vos déclarations et optimisez votre fiscalité dans le respect des règles.<br><a href="https://www.inextenso.fr/nos-offres/fiscalite/">Fiscalité</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Pilotez</small><h3>Juridique</h3></div><div class="body">Statuts, assemblées, approbation des comptes, vous restez en règle sans y passer vos soirées.<br><a href="https://www.inextenso.fr/nos-offres/juridique/">Juridique</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Pilotez</small><h3>Audit et CAC</h3></div><div class="body">Vous faites certifier vos comptes ou auditer vos process par un commissaire aux comptes.<br><a href="https://www.inextenso.fr/nos-offres/audit-et-commissariat-aux-comptes/">Audit et commissariat aux comptes</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Développez</small><h3>Innovation</h3></div><div class="body">Vous financez votre R&amp;D et valorisez vos projets innovants.<br><a href="https://www.inextenso.fr/nos-offres/conseil-innovation/">Conseil en innovation</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Développez</small><h3>Patrimoine</h3></div><div class="body">Vous articulez patrimoine professionnel et personnel, rémunération et retraite.<br><a href="https://www.inextenso.fr/nos-offres/gestion-patrimoine/">Gestion de patrimoine</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Développez</small><h3>International</h3></div><div class="body">Vous exportez ou ouvrez une filiale avec un accompagnement comptable et fiscal adapté.<br><a href="https://www.inextenso.fr/nos-offres/developpement-a-linternational/">Développement à l'international</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Développez</small><h3>RSE</h3></div><div class="body">Vous structurez votre démarche RSE et répondez aux attentes de vos clients et financeurs.<br><a href="https://www.inextenso.fr/nos-offres/accompagnement-rse/">Accompagnement RSE</a></div></div>
+      <div class="xp"><div class="img"></div><div class="band"><small>Cédez</small><h3>Transmission</h3></div><div class="body">Vous préparez la cession de votre entreprise ou le rachat d'une société.<br><a href="https://www.inextenso.fr/nos-offres/cession-acquisition-transmission-entreprise/">Cession et transmission d'entreprise</a></div></div>
+    </div>
+    <p class="maill">Même format que le bloc expertises du gabarit agence V2 (accordé par Marie le 15/10). Maillage montant vers les piliers /nos-offres/, ancre = nom du service, chaque URL contrôlée en 200 le 09/12/2026 et liée une seule fois dans la page.</p>
+  </div>
+</section>
+
+<!-- H6. VOS EXPERTS PAR SPECIALITE (propre au hub) -->
+<section class="rel" id="experts">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Vos interlocuteurs <span class="hubchip">Hub</span></span>
+    <h2>Vos experts à Nantes, par spécialité</h2>
+    <p class="lead">Vous avez un besoin précis ? Voici qui vous accompagne dans nos agences nantaises.</p>
+    <div class="grid g3" style="margin-top:20px;">
+      <div class="xpert"><h3>Création et reprise</h3><ul><li>Olivier Sauvaget<span>Directeur d'agence, expert-comptable associé, Nantes Erdre</span></li><li>Yannick Drapeau<span>Directeur d'agence associé, artisanat, Haute-Goulaine</span></li><li>Mathéo Prieur et Justine Lages<span>Conseillers création et reprise</span></li></ul></div>
+      <div class="xpert"><h3>Innovation et start-up</h3><ul><li>Alban Vollard<span>Directeur d'agence, expert-comptable associé, Nantes Centre</span></li><li>Yoann Jutel<span>Président de région, expert-comptable associé, Saint-Herblain</span></li><li>Caroline Barraud et Alex Tessier<span>Managers, Nantes Centre</span></li></ul></div>
+      <div class="xpert"><h3>PME et ETI</h3><ul><li>Sophie Rousseau<span>Expert-comptable associée, Nantes Erdre</span></li><li>Magalie Giroire<span>Directrice d'agence, expert-comptable associée, Saint-Herblain</span></li><li>Grégory Galle et Cédric Lesur<span>Experts-comptables associés, Saint-Herblain</span></li></ul></div>
+      <div class="xpert"><h3>Franchise et réseaux</h3><ul><li>Yannick Murzeau<span>Expert-comptable associé, Nantes Erdre</span></li><li>Magalie Giroire<span>Saint-Herblain, également spécialiste international</span></li></ul></div>
+      <div class="xpert"><h3>Audit et commissariat aux comptes</h3><ul><li>Erwann Huby<span>Expert-comptable associé, Nantes Erdre</span></li></ul></div>
+      <div class="xpert"><h3>Associations, immobilier, libéraux</h3><ul><li>Julien Barbeau<span>Associations, Saint-Herblain</span></li><li>Jérôme Pabot<span>Immobilier, Saint-Herblain</span></li><li>Yoann Jutel<span>Professions libérales, Saint-Herblain</span></li></ul></div>
+    </div>
+    <p class="maill">Bloc propre au hub et principal différenciant face aux concurrents (KER, Numbr, Baker Tilly présentent une seule équipe). Données tirées des fiches interlocuteurs déjà en ligne sur les 4 pages agences (16 personnes). Photos reprises des pages agences. Balisage : chaque nom référence le Person déjà déclaré (@id https://www.inextenso.fr/#/schema/person/[prenom-nom]), on ne recrée pas de nouvelle entité. Se met à jour avec les pages agences.</p>
+  </div>
+</section>
+
+<!-- H7. PROFILS ACCOMPAGNES -->
+<section class="grey rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Votre profil</span>
+    <h2>Des experts qui connaissent votre activité</h2>
+    <div class="grid g3" style="margin-top:24px;">
+      <a class="card link" href="https://www.inextenso.fr/besoin/expert-comptable-pme/"><h3>Expert-comptable pour les PME</h3><p>Pilotage, trésorerie, tableaux de bord et obligations réglementaires de votre PME.</p></a>
+      <a class="card link" href="https://www.inextenso.fr/besoin/expert-comptable-franchise-reseaux/"><h3>Franchise et réseaux</h3><p>Franchiseur ou franchisé, vous comparez vos performances et structurez votre développement.</p></a>
+      <a class="card link" href="https://www.inextenso.fr/besoin/expert-comptable-profession-liberale/"><h3>Professions libérales</h3><p>Santé, droit, conseil, vous sécurisez votre régime fiscal et vos cotisations.</p></a>
+      <a class="card link" href="https://www.inextenso.fr/besoin/expert-comptable-association/"><h3>Associations et ESS</h3><p>Vous fiabilisez vos comptes, vos subventions et vos obligations de transparence.</p></a>
+      <a class="card link" href="https://www.inextenso.fr/besoin/expert-comptable-batiment/"><h3>Bâtiment et BTP</h3><p>Vous suivez vos marges chantier par chantier et votre trésorerie.</p></a>
+      <a class="card link" href="https://www.inextenso.fr/besoin/expert-comptable-cafe-hotel-restaurant-chr/"><h3>Cafés, hôtels, restaurants</h3><p>Vous maîtrisez vos coûts, votre caisse et votre masse salariale.</p></a>
+    </div>
+    <p class="maill">Maillage transversal vers les pages /besoin/. Choix des 6 profils calé sur les spécialités réellement affichées par les agences nantaises (PME, franchise, libéraux, associations) et sur l'économie locale (BTP, CHR), à ajuster par Marie.</p>
+  </div>
+</section>
+
+<!-- H8. CHIFFRES CLES -->
+<section class="rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Chiffres clés</span>
+    <h2>In Extenso à Nantes en chiffres</h2>
+    <div class="stats" style="margin-top:24px;">
+      <div class="stat"><div class="v">5</div><div class="l">agences dans la métropole nantaise</div></div>
+      <div class="stat"><div class="v">16</div><div class="l">experts et conseillers à votre écoute</div></div>
+      <div class="stat"><div class="v">4,8/5</div><div class="l">note moyenne sur 108 avis clients</div></div>
+    </div>
+    <p class="maill">Trois chiffres vérifiables à date (comptés sur les pages agences). Option : remplacer « 16 » par le nombre de collaborateurs d'In Extenso Ouest Atlantique sur Nantes, <span class="sugg">à fournir par la région</span>. Aucun chiffre réglementaire dans ce bloc (règle du 14/10).</p>
+  </div>
+</section>
+
+<!-- H9. AVIS CLIENTS PAR AGENCE -->
+<section class="grey rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Ils nous font confiance</span>
+    <h2>Nos agences nantaises vues par leurs clients</h2>
+    <table class="notes">
+      <tr><th>Agence</th><th>Note</th><th>Avis</th><th></th></tr>
+      <tr><td>Nantes Erdre</td><td>4,9/5</td><td>47</td><td><a href="#">Lire les avis</a></td></tr>
+      <tr><td>Nantes Saint-Herblain</td><td>4,7/5</td><td>39</td><td><a href="#">Lire les avis</a></td></tr>
+      <tr><td>Haute-Goulaine</td><td>4,6/5</td><td>16</td><td><a href="#">Lire les avis</a></td></tr>
+      <tr><td>Nantes Centre</td><td>4,8/5</td><td>6</td><td><a href="#">Lire les avis</a></td></tr>
+      <tr><td>Nantes Sud</td><td colspan="2">[à relier]</td><td></td></tr>
+    </table>
+    <div class="reviews" style="margin-top:24px;">
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>[Avis synchronisé depuis la fiche Google de l'agence]</p><div class="who">Prénom N. &middot; date</div><div class="via">Avis Google, Nantes Erdre</div></div>
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>[Avis synchronisé]</p><div class="who">Prénom N. &middot; date</div><div class="via">Avis Custplace, Saint-Herblain</div></div>
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>[Avis synchronisé]</p><div class="who">Prénom N. &middot; date</div><div class="via">Avis Google, Haute-Goulaine</div></div>
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>[Avis synchronisé]</p><div class="who">Prénom N. &middot; date</div><div class="via">Avis Google, Nantes Centre</div></div>
+    </div>
+    <p class="maill">Même logique que le gabarit agence V3 (Google + Custplace), avec la source et l'agence sur chaque avis. Uniquement de la synchronisation, jamais d'avis recopiés. Pas de balisage AggregateRating sur le hub : la note globale mélange plusieurs établissements, chaque note reste balisée sur sa page agence. Levier n°1 en parallèle : faire grimper les avis Google de Nantes Centre (6 avis, contre 414 pour Numbr).</p>
+  </div>
+</section>
+
+<!-- H10. TEMOIGNAGES -->
+<section class="rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Témoignages</span>
+    <h2>Des entrepreneurs nantais accompagnés</h2>
+    <div class="grid g2" style="margin-top:22px;">
+      <div class="temo"><q>Je pense que le premier facteur de réussite c'est l'écoute, l'écoute de l'écosystème, des conseils qu'on peut nous donner et ensuite de bien préparer son projet.</q><div class="meta"><strong>Nathaniel Beaumal, Terra Innova</strong>Ingénierie, BTP, Vertou (44). Création d'entreprise, gestion, comptabilité. Accompagné par In Extenso Nantes Erdre.</div></div>
+      <div class="temo"><q>In Extenso Création Reprise m'a aidé à construire tout mon business plan et à challenger mon projet pour aller chercher des partenaires bancaires.</q><div class="meta"><strong>Stevens Chitel, KRAFT</strong>Commerce, décoration et cadeaux. Création d'entreprise, gestion, comptabilité. Accompagné par In Extenso Haute-Goulaine.</div></div>
+    </div>
+    <p class="maill">Verbatims réels, repris mot pour mot des pages /temoignage/ rattachées aux agences nantaises (2 sur les 102 publiés). Pas de lien vers les pages témoignages (choix du gabarit agence V3). Pas de balisage Review. Un 3e témoignage nantais serait bienvenu <span class="sugg">à demander à la région</span>.</p>
+  </div>
+</section>
+
+<!-- H11. METHODE -->
+<section class="grey rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Notre méthode</span>
+    <h2>Comment se passe l'accompagnement ?</h2>
+    <div style="margin-top:22px;">
+      <div class="step"><div class="num">01</div><div><h3>Un premier rendez-vous dans l'agence la plus proche</h3><p>Un échange pour comprendre votre activité, vos besoins et vos objectifs.</p></div></div>
+      <div class="step"><div class="num">02</div><div><h3>Un plan de mission sur mesure</h3><p>Vous recevez une lettre de mission qui détaille les prestations et les honoraires.</p></div></div>
+      <div class="step"><div class="num">03</div><div><h3>Une équipe dédiée à Nantes</h3><p>Des interlocuteurs locaux identifiés vous suivent dans la durée.</p></div></div>
+      <div class="step"><div class="num">04</div><div><h3>Un conseil continu</h3><p>Au quotidien comme sur vos nouveaux projets, votre équipe reste disponible.</p></div></div>
+    </div>
+    <p style="margin-top:28px;"><a href="#contact" class="btn orange">Prendre un premier rendez-vous</a></p>
+    <p class="maill">Repris du gabarit agence V4, seule la mention de la ville change. CTA validé par Marie sur le gabarit agence.</p>
+  </div>
+</section>
+
+<!-- H12. FAQ LOCALE -->
+<section class="rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2>Questions fréquentes sur nos agences de Nantes</h2>
+    <div class="faq" style="margin-top:18px;">
+      <details open><summary>Quelle agence In Extenso choisir à Nantes ?</summary><p>Choisissez l'agence la plus proche de votre entreprise. Nantes Erdre couvre le nord de la métropole, Saint-Herblain l'ouest, Nantes Sud le secteur de Rezé, Nantes Centre le centre-ville et Haute-Goulaine le sud-est et le vignoble. Les cinq agences proposent le même accompagnement, et un conseiller vous oriente vers le bon spécialiste si besoin.</p></details>
+      <details><summary>Combien coûte un expert-comptable à Nantes ?</summary><p>Les honoraires dépendent de votre forme juridique, du volume de pièces à traiter, du nombre de salariés et des missions confiées. Après un premier rendez-vous, vous recevez une proposition chiffrée, puis une lettre de mission qui détaille prestations et honoraires. [Fourchette indicative à ajouter si In Extenso le souhaite]</p></details>
+      <details><summary>Accompagnez-vous la création d'entreprise à Nantes ?</summary><p>Oui. Des conseillers création et reprise vous aident à choisir votre statut, à construire votre prévisionnel et votre business plan, et à préparer vos demandes de financement. Ils interviennent depuis les agences de Nantes Centre, Nantes Erdre, Saint-Herblain et Haute-Goulaine.</p></details>
+      <details><summary>Intervenez-vous dans les communes autour de Nantes ?</summary><p>Oui. Nos agences accompagnent les entreprises de toute la métropole, de Carquefou à Rezé, de Saint-Herblain à Vertou. Plus loin en Loire-Atlantique, les agences d'Ancenis, de Pornic et de La Baule prennent le relais.</p></details>
+      <details><summary>Peut-on changer d'expert-comptable en cours d'année ?</summary><p>Oui. Vous mettez fin à votre lettre de mission actuelle en respectant le préavis prévu, puis votre nouveau cabinet prend contact avec le précédent pour récupérer votre dossier, comme le prévoient les règles de la profession. Nous organisons la reprise pour que vos échéances soient tenues.</p></details>
+      <details><summary>Êtes-vous prêts pour la facture électronique ?</summary><p>Oui. Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques. L'émission devient obligatoire pour les PME, les TPE et les micro-entreprises au 1er septembre 2027. Nos agences vous accompagnent dans le choix de votre plateforme et l'adaptation de vos process. <a href="https://www.inextenso.fr/nos-offres/comptabilite/facture-electronique-obligatoire-pour-tous-en-2026/" style="text-decoration:underline">Tout savoir sur la facture électronique</a></p></details>
+      <details><summary>Avez-vous un commissaire aux comptes à Nantes ?</summary><p>Oui. Erwann Huby, expert-comptable associé spécialiste du commissariat aux comptes, intervient depuis l'agence de Nantes Erdre pour la certification des comptes et les missions d'audit.</p></details>
+      <details><summary>Comment prendre rendez-vous ?</summary><p>Appelez directement l'agence de votre choix ou remplissez le formulaire en bas de page pour être recontacté. La plupart de nos agences nantaises vous reçoivent du lundi au jeudi, de 8h30 à 12h30 et l'après-midi jusqu'à 17h30 ou 18h.</p></details>
+    </div>
+    <p class="maill">8 questions, réponses courtes et factuelles, balisées en FAQPage mot pour mot. Q2 cible « expert comptable nantes prix » (requête associée relevée sur Haloscan). Q6 : dates de la réforme (loi de finances 2024), à faire relire par l'expert. Fort levier longue traîne locale et GEO.</p>
+  </div>
+</section>
+
+<!-- H13. AGENCES A PROXIMITE -->
+<section class="grey rel">
+  <span class="tag new">Nouveau bloc</span>
+  <div class="wrap">
+    <span class="eyebrow">Autour de Nantes</span>
+    <h2>Nos autres agences en Loire-Atlantique et en Vendée</h2>
+    <div class="grid g4" style="margin-top:22px;">
+      <div class="bureau"><h3>Ancenis</h3><div class="d">44150 Ancenis-Saint-Géréon</div><a class="go" href="https://www.inextenso.fr/agence/expert-comptable-ancenis/">Expert-comptable à Ancenis</a></div>
+      <div class="bureau"><h3>Pornic</h3><div class="d">44210 Pornic</div><a class="go" href="https://www.inextenso.fr/agence/expert-comptable-pornic/">Expert-comptable à Pornic</a></div>
+      <div class="bureau"><h3>La Baule</h3><div class="d">44351 Guérande</div><a class="go" href="https://www.inextenso.fr/agence/expert-comptable-la-baule/">Expert-comptable à La Baule</a></div>
+      <div class="bureau"><h3>Challans</h3><div class="d">85300 Challans</div><a class="go" href="https://www.inextenso.fr/agence/expert-comptable-challans/">Expert-comptable à Challans</a></div>
+    </div>
+    <p class="maill">Maillage inter-agences du même bassin, utile au crawl et au SEO local. Ancre = « expert-comptable à [ville] ».</p>
+  </div>
+</section>
+
+<!-- H14. ACTUALITES -->
+<section class="rel">
+  <span class="tag exist">Existant</span>
+  <div class="wrap">
+    <span class="eyebrow">En ce moment</span>
+    <h2>L'actualité d'In Extenso Ouest Atlantique</h2>
+    <div class="grid g3" style="margin-top:22px;">
+      <div class="card"><small>Actualité</small><h3>In Extenso Ouest Atlantique devient mécène des P'tits Doudous</h3></div>
+      <div class="card"><small>Actualité</small><h3>In Extenso Ouest Atlantique s'engage pour l'intégration des personnes en situation de handicap</h3></div>
+      <div class="card"><small>Actualité</small><h3>In Extenso Ouest Atlantique devient partenaire de L'Addition</h3></div>
+    </div>
+    <p class="maill">Bloc existant conservé tel quel. Il prouve l'ancrage local (mécénat, partenariats) et alimente l'E-E-A-T de la page.</p>
+  </div>
+</section>
+
+<!-- H15. CONVERSION FINALE -->
+<section class="rel" id="contact" style="padding:0;">
+  <span class="tag exist">Existant</span>
+  <div class="conv">
+    <div class="left">
+      <h2>Être recontacté</h2>
+      <p>Indiquez votre commune et votre besoin, l'agence In Extenso la plus proche vous rappelle.</p>
+      <p>Nantes Erdre &middot; <a href="tel:+33240525900">02 40 52 59 00</a><br>Saint-Herblain et Nantes Centre &middot; <a href="tel:+33251801800">02 51 80 18 00</a><br>Nantes Sud &middot; <a href="tel:+33228912699">02 28 91 26 99</a><br>Haute-Goulaine &middot; <a href="tel:+33240136565">02 40 13 65 65</a></p>
+    </div>
+    <div class="right">
+      <input class="field" placeholder="Nom et prénom"><input class="field" placeholder="Téléphone"><input class="field" placeholder="Commune de votre entreprise"><input class="field" placeholder="Votre besoin"><button class="btn orange">Être recontacté</button>
+    </div>
+  </div>
+</section>
+</body>
+</html>
